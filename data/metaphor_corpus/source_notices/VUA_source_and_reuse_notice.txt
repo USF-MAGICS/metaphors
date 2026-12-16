@@ -1,0 +1,8 @@
+VUA consists of excerpts from BNC-Baby with expert metaphor annotations. The VUA source documentation states that non-commercial use is subject to the BNC Licence and inclusion of the original header. This compilation is prepared for personal non-commercial research. It does not grant new redistribution rights.
+Original corpus https://hdl.handle.net/20.500.12024/2541
+Original source was unreachable during this build, so data were obtained from the CreativeLang VUA20 mirror.
+Mirror https://huggingface.co/datasets/CreativeLang/vua20_metaphor
+The mirror's README advertises CC BY 2.0. This does not establish that BNC source-text conditions are superseded. Check the original corpus terms before redistributing or using commercially.
+Underlying corpus description https://huggingface.co/datasets/matejklemen/vuamc
+BNC licence link given by that description http://www.natcorp.ox.ac.uk/docs/licence.html
+Shared-task repository https://github.com/EducationalTestingService/metaphor/tree/master/VUA-shared-task

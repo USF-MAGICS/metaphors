@@ -1,0 +1,25 @@
+{
+  "sentence_rows": 15792,
+  "labels": {
+    "metaphor": 7696,
+    "no_annotated_metaphor": 6190,
+    "uncertain_partial_coverage": 1906
+  },
+  "genre_counts": {
+    "academic": 2831,
+    "conversation": 7102,
+    "fiction": 3579,
+    "news": 2280
+  },
+  "source_combinations": {
+    "VUA20": 13434,
+    "MUNCH + VUA20": 2357,
+    "MUNCH": 1
+  },
+  "target_annotation_rows": 185303,
+  "interpretation_pair_rows": 2984,
+  "starter_rows": 500,
+  "source_conflicts": [],
+  "genre_documents_mapped_from_MUNCH": 117,
+  "unique_normalized_sentence_texts": 14204
+}

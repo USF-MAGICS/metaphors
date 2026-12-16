@@ -1,0 +1,11 @@
+﻿study,data,coverage_decision
+Krennmayr & Steen (2017),VUA20 sentence and word annotations,"included via shared-task mirror; corpus descendant, not direct extraction from chapter"
+Wu et al. (2018),VUA detection data,"same underlying corpus family; this compilation uses VUA20 release, not a reconstruction of the 2018 splits"
+Liu et al. (2020),VUA20 detection data,included via CreativeLang mirror
+Reimann & Scheffler (2025),VUA20 and additional evaluation texts,VUA20 family included; extra texts and model predictions not included
+Chakrabarty et al. (2021),MERMAID generation data,not merged: generated/literal task roles do not establish exhaustive sentence-level binary labels
+Stowe et al. (2021),conceptual mapping generation data,not merged: generation pairs are a different annotation task
+Urbonaitė & Shcherbino (2026),elicited brain comparisons,not included: no verified downloadable sentence-label release used
+Tong et al. (2024),MUNCH original metaphor targets and paraphrase judgments,included from author repository; MUNCH overlaps VUA and is not an independent corpus
+Sanchez-Bayona & Agerri (2025),inference evaluation datasets,not merged: inference labels are not metaphor/non-metaphor labels
+Liu et al. (2024),long-context retrieval data,not included: no metaphor annotation task
